@@ -1,0 +1,43 @@
+﻿Drug,Class ID
+Warfarin,C1
+Heparin,C1
+Enoxaparin,C1
+Aspirin,C2
+Clopidogrel,C2
+Metformin,C10
+Glimepiride,C11
+Gliclazide,C11
+Insulin,C14
+Digoxin,C32
+Amiodarone,C18
+Furosemide,C7
+Spironolactone,C7
+Fenofibrate,C9
+Paracetamol,C15
+Naproxen,C15
+Tramadol,C16
+Amoxicillin,C20
+Metronidazole,C23
+Cefixime,C21
+Ceftriaxone,C21
+Cefuroxime,C21
+Linezolid,C22
+Isoniazid,C24
+Pyrazinamide,C24
+Ethambutol,C24
+Domperidone,C25
+Ondansetron,C25
+Itopride,C25
+Sucralfate,C33
+Montelukast,C28
+Gabapentin,C29
+Amitriptyline,C29
+Atropine,C29
+Propofol,C29
+Dapsone,C34
+Vitamin D3,C30
+Calcium carbonate,C30
+Folic acid,C30
+Vitamin B12,C30
+Amlodipine,C6
+Verapamil,C6

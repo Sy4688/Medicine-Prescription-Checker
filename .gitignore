@@ -1,0 +1,9 @@
+# Ignore the virtual environment folder 
+venv/
+
+# Ignore Python's temporary caching files
+**/__pycache__/
+*.pyc
+
+# Ignore environment variables / secret keys file (we will use this later)
+.env

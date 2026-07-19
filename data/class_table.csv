@@ -1,0 +1,36 @@
+﻿Class ID,Pharmacological class,Mechanism of action
+C1,Anticoagulants,Inhibiting clotting cascade to prevent fibrin formation
+C2,Antiplatelet agents,Inhibit platelet activation or aggregation
+C3,Beta blockers,Block beta-adrenergic receptors reducing heart rate and cardiac output
+C4,ACE inhibitors,Inhibit angiotensin-converting enzyme reducing angiotensin II formation
+C5,Angiotensin receptor blockers,Block angiotensin II AT1 receptors causing vasodilation
+C6,Calcium channel blockers,Block L-type calcium channels reducing cardiac contractility and vascular tone
+C7,Diuretics,Increases renal excretion of sodium and water
+C8,Statins,Inhibit HMG-CoA reductase reducing cholesterol synthesis
+C9,Fibrates,Activate PPAR-alpha increasing fatty acid oxidation and lowering triglycerides
+C10,Biguanides,Reduce hepatic gluconeogenesis and increase insulin sensitivity
+C11,Sulfonylureas,Stimulate pancreatic Beta-cells to release insulin
+C12 ,DPP-4 inhibitors,"Inhibit DPP-4 enzyme, increases incretin levels and insulin secretion"
+C13,Thiazolidinediones,"Activate PPAR-gamma, increases insulin sensitivity"
+C14,Insulin,Replace endogenous insulin to regulate glucose metabolism
+C15,NSAIDs/non-opioid analgesics,Inhibit cyclooxygenase(COX) enzymes reducing prostaglandin synthesis
+C16,Opioid analgesics,Activate opioid receptors producing analgesia
+C17,Macrolide antibiotics,Inhibit bacterial protein synthesis(50S ribosome)
+C18,Penicillins,Inhibit bacterial cell wall synthesis
+C19,Cepalosporins,Inhibit bacterial cell wall synthesis
+C20,Fluoroquinolones,Inhibit bacterial DNA gyrase/topoisomerase IV
+C21,Tetracyclines,Inhibit bacterial protein synthesis(30S ribosome)
+C22,Oxazolidinones,Prevent formation of bacterial initiation complex
+C23,Nitroimidazoles,Generate toxic radicals damaging microbial DNA
+C24,Proton pump inhibitors,Irreversibly inhibit gastric H+/K+ ATPase
+C25,Antiemetics,Block dopamine or serotonin receptors to prevent vomiting
+C26,Bronchodilators,Relax airway smooth muscle via Beta2 receptor activation
+C27,Corticosteroids,Suppress inflammatory gene expression
+C28,Leukotriene receptor antagonists,Block leukotriene receptors reducing bronchoconstriction
+C29,CNS depressants,Enhance inhibitory neurotransmission in CNS
+C30,Vitamins/mineral supplements,Replace essential nutrients
+C31,Local anesthetics,Block voltage-gated Na⁺ channels → inhibit nerve impulse conduction
+C32,Cardiac glycosides,Inhibit Na⁺/K⁺-ATPase → increase intracellular Ca²⁺ → enhance cardiac contraction.
+C33,Gastroprotective agents,Reduce gastric acid and/or increase mucosal defense → protect gastric lining.
+C34,Sulfone antimicrobials,Inhibit folic acid synthesis by blocking dihydropteroate synthase → bacteriostatic.
+C35,Antitubercular drugs,Inhibit mycolic acid synthesis or vital processes in Mycobacterium tuberculosis → kill/inhibit bacteria.

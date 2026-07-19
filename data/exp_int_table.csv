@@ -1,0 +1,9 @@
+﻿Drug A,Drug B/Class,Risk,Clinical outcome
+Amlodipine,C3,Minor,minimal effect on cardiac conduction
+Furosemide,C4,None,
+Furosemide,C5,None,
+Spironolactone,C4,MAJOR,Hyperkalemia leading to arrhythmia
+Spironolactone,C5,MAJOR,Severe hyperkalemia risk
+Ciprofloxacin,C10,Moderate,hypoglycemia/hyperglycemia
+Levofloxacin,C10,Moderate,Altered glucose control
+Linezolid,Amitriptyline,MAJOR,Serotonin syndrome

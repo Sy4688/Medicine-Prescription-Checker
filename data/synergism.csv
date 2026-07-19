@@ -1,0 +1,16 @@
+﻿Drug A,Drug B,Type,Clinical Outcome
+Rifampicin,Isoniazid,Complementary,Enhanced TB killing
+Rifampicin,Pyrazinamide,Complementary,Sterilizing action
+Rifampicin,Ethambutol,Complementary,Prevents resistance
+Isoniazid,Pyrazinamide,Complementary,Shortens therapy duration
+Salbutamol,Budesonide,Complementary,Bronchodilation+anti-inflammatory
+Formoterol,Budesonide,Complementary,Long-term asthma control
+Telmisartan,Amlodipine,Complementary,Better BP control
+Losartan,Amlodipine,Complementary,Synergistic antihypertensive
+Enalapril,Amlodipine,Complementary,Improved BP reduction
+Metformin,Glimepiride ,Additive,Increased glucose lowering 
+Metformin,Sitagliptin,Additive,Improved glycemic control
+Metformin,Teneliglipten,Additive,Enhanced insulin response
+Pantoprazole,Domperidone,Adjunct,Symptom relief in GERD
+Rabeprazole,Itopride,Adjunct,Improved gastric motility
+Pantoprazole,Sucralfate,Adjunct,Ulcer healing support

@@ -1,0 +1,14 @@
+﻿Interaction ID,Class A,Class B,Risk,Clinical outcome
+Int1,C1,C2,MAJOR,Increased bleeding risk
+Int2,C1,C11,MAJOR,GI bleeding
+Int3,C2,C11,Moderate,Increased bleeding risk
+Int4,C3,C10,Moderate,Masked hypoglycemia symptoms
+Int5,C3,C6,Moderate,Bradycardia/heart block
+Int6,C4,C7,Moderate,Hypotension
+Int7,C4,C7,MAJOR,Hyperkalemia risk (with K-sparing diuretics)
+Int8,C5,C7,MAJOR,Hyperkalemia risk (with K-sparing diuretics)
+Int9,C8,C9,MAJOR,Myopathy/ rhabdomyolysis
+Int10,C11,C7,Moderate,Reduced diuretic efficacy
+Int11,C11,C4,Moderate,Reducedanithypertensive effect 
+Int12,C17,C17,Moderate,Excess sedation
+Int13,C13,C10,Moderate,Altered glucose control
