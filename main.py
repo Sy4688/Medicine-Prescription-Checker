@@ -176,7 +176,7 @@ async def analyze_prescription(file: UploadFile = File(...)):
             "list of medications (names, dosages, and frequencies)."
         )
         
-        # We try the high-performance gemini-3.5-flash model first
+        #Try the high-performance gemini-3.5-flash model first
         try:
             print("Sending request to primary engine (gemini-3.5-flash)...")
             response = client.models.generate_content(
