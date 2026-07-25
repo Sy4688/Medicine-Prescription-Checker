@@ -190,7 +190,7 @@ async def analyze_prescription(file: UploadFile = File(...)):
             )
         except Exception as primary_error:
             # If Google's servers are overloaded (503), we seamlessly failover to the ultra-stable gemini-2.5-flash
-            print(f"⚠️ Primary model overloaded or busy. Falling back to stable gemini-2.5-flash... Error: {primary_error}")
+            print(f"⚠️ Primary model overloaded or busy. Falling back to stable gemini-3.1-flash-lite... Error: {primary_error}")
             response = client.models.generate_content(
                 model='gemini-3.1-flash-lite',
                 contents=[image, prompt],
