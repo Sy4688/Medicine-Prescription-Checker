@@ -10,8 +10,6 @@ from pydantic import BaseModel
 from typing import List, Optional
 from PIL import Image
 
-load_dotenv()
-
 import os
 load_dotenv()
 
