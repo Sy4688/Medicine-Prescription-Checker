@@ -101,19 +101,17 @@ The application uses structured pharmacological knowledge tables containing:
 Medicine-Prescription-Checker/
 
 │
-├── backend/
-│   ├── main.py
-│   ├── models.py
+├── main.py
 │
-├── frontend/
-│   ├── frontend.py
+├── frontend.py
 │
 ├── data/
 │   ├── class_table.csv
 │   ├── stem_table.csv
 │   ├── interaction_table.csv
 │   ├── exp_int_table.csv
-│   ├── synergism_table.csv
+│   ├── synergism.csv
+|   ├── exception_drug_table.csv
 │
 ├── requirements.txt
 └── README.md
