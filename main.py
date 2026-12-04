@@ -13,14 +13,6 @@ from PIL import Image
 import os
 load_dotenv()
 
-# --- DEBUGGING SCRIPT (Remove this after testing!) ---
-debug_key = os.environ.get("GEMINI_API_KEY")
-if debug_key:
-    print(f"🔑 Key Detected! Length: {len(debug_key)} characters")
-    print(f"🔑 Starts with: {debug_key[:6]} | Ends with: {debug_key[-4:]}")
-else:
-    print("❌ No GEMINI_API_KEY was found in your environment variables!")
-# -----------------------------------------------------
 app = FastAPI(title="Prescription Analyzer Engine")
 
 # --- ENABLE CORS FOR SECURITY ---
